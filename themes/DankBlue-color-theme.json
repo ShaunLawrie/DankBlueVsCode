@@ -110,6 +110,8 @@
 		"sideBarSectionHeader.foreground": "#ffffff",
 		"sideBarTitle.foreground": "#ffffff",
 		"statusBar.background": "#000000",
+		"statusBar.noFolderBackground": "#000000",
+		"statusBar.noFolderForeground": "#ffffff",
 		"statusBarItem.remoteBackground": "#484848",
 		"statusBarItem.remoteForeground": "#ffffff",
 		"tab.border": "#000000",
